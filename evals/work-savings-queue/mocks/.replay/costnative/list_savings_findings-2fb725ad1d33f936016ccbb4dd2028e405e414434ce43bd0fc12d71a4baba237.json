@@ -1,0 +1,13 @@
+{
+  "input": {
+    "workspace_id": "wsp_XG-lR2vXB7Ma_bvUomUv2w",
+    "stages": [
+      "verified"
+    ],
+    "sort": "largestSaving"
+  },
+  "output": "{\"data\":[{\"title\":\"Move the logs-archive bucket to S3 Intelligent-Tiering\",\"id\":\"sav_RAO98OfDaC1CfUvM8C_cCw\",\"estimatedMonthlySaving\":\"300.00000000\",\"currency\":\"USD\",\"status\":\"verified\",\"type\":\"storage\",\"source\":\"billingAnalysis\",\"confidence\":\"high\",\"risk\":\"low\",\"effort\":\"low\",\"ownerName\":\"Platform team\",\"verifiedMonthlySaving\":\"214.75000000\",\"lastMeasurement\":{\"outcome\":\"partial\",\"monthlySaving\":\"214.75000000\",\"measuredAt\":\"2026-10-30T05:00:00Z\"},\"evidence\":\"92% of objects not read in 90 days.\",\"resourceId\":\"arn:aws:s3:::logs-archive-210987654321\"}]}",
+  "verdict": "ok",
+  "recordedAt": "2026-12-29T16:25:44.656Z",
+  "model": "claude-sonnet-5-6"
+}

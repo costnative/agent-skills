@@ -1,0 +1,15 @@
+{
+  "id": "crs_Wk5lY9rE3pO7rT1sU5bS9c",
+  "costReportId": "crp_Mn8bV6cX4zL2kJ0hG8fD6s",
+  "name": "Weekly platform spend",
+  "frequency": "weekly",
+  "deliveryHour": 8,
+  "timeZone": "Europe/Berlin",
+  "channelIds": [
+    "app_Sl4kC8hN2nE6lF0iN4aN8c"
+  ],
+  "isEnabled": true,
+  "dayOfWeek": "monday",
+  "nextScheduledAt": "2026-12-14T07:00:00Z",
+  "createdAt": "2026-12-10T09:10:00Z"
+}

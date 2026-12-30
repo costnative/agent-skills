@@ -1,0 +1,19 @@
+{
+  "name": "costnative",
+  "owner": { "name": "Costnative", "url": "https://costnative.com" },
+  "metadata": {
+    "description": "Costnative's plugin for Claude Code: task skills and the Costnative MCP server."
+  },
+  "plugins": [
+    {
+      "name": "costnative",
+      "source": "./",
+      "description": "Investigate cloud and AI spend, budgets, savings, commitments and Kubernetes efficiency in Costnative."
+    },
+    {
+      "name": "cost-audits",
+      "source": "./plugins/cost-audits",
+      "description": "Audit your own cloud and AI bills with no Costnative account: why the bill changed, tag coverage, commitment use, AI spend by model and AI coding seats."
+    }
+  ]
+}

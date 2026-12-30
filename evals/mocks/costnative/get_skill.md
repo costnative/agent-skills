@@ -1,0 +1,33 @@
+{
+  "skill": "cost-recipes",
+  "file": "references/weekly-services-pulse.md",
+  "content": "# Weekly services report\n\n## Outcome\n\nSpend per service per week over the last 30 days, the week against the week before for each service, largest change first, and, after a yes, the same view saved as a weekly report the team can open again.\n\n## Tools\n\n1. `list_cost_reports` to see whether such a report exists.\n2. `query_costs` with date range last30Days, granularity week, grouped by `serviceName`.\n3. `create_cost_report` named for the request, with the same window and granularity, the grouping, chart stackedBar, measure cost, and the cost basis, credits, refunds and tax the meta of the figures shown names, after the yes.\n4. `get_cost_report_data` for the saved report, to read it back.\n\n## Confirm before\n\n`create_cost_report`: show the figures, then the name, window, granularity, grouping, filter and chart it will save, and ask. Save nothing without a yes.\n\n## Leaves behind\n\nOne saved cost report, or nothing when the user says no.\n\nDocs: https://docs.costnative.com/cost-reports/explore\n",
+  "files": [
+    "SKILL.md",
+    "references/ai-spend-by-model-and-token-type.md",
+    "references/ai-token-budget.md",
+    "references/billed-total-for-an-invoice.md",
+    "references/budget-versus-actual-dashboard.md",
+    "references/commitment-coverage-gap.md",
+    "references/cost-of-a-pull-request.md",
+    "references/cost-per-unit.md",
+    "references/credits-used.md",
+    "references/environment-costs.md",
+    "references/environment-virtual-tag.md",
+    "references/explain-a-report-slice.md",
+    "references/investigate-a-costly-bigquery-job.md",
+    "references/kubernetes-namespace-weekly-report.md",
+    "references/month-in-one-currency.md",
+    "references/month-over-month-change.md",
+    "references/new-spend-anomalies.md",
+    "references/recurring-event-cost.md",
+    "references/savings-by-owner.md",
+    "references/seller-and-marketplace-spend.md",
+    "references/spike-alert-with-replay.md",
+    "references/team-showback-segments.md",
+    "references/untagged-cost-by-account.md",
+    "references/weekly-report-to-a-channel.md",
+    "references/weekly-services-pulse.md"
+  ],
+  "writes": true
+}

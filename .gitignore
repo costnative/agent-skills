@@ -1,0 +1,3 @@
+evals/results/
+plugins/*/evals/results/
+evals-no-server/results/

@@ -1,0 +1,15 @@
+{
+  "name": "costnative",
+  "displayName": "Costnative",
+  "version": "0.1.0",
+  "description": "Investigate cloud and AI spend, budgets, savings, commitments and Kubernetes efficiency in Costnative from Cursor, through the Costnative MCP server's tools.",
+  "author": { "name": "Costnative" },
+  "homepage": "https://docs.costnative.com/developers/agent-skills",
+  "repository": "https://github.com/costnative/agent-skills",
+  "license": "Apache-2.0",
+  "keywords": ["finops", "cloud-costs", "mcp", "costnative"],
+  "logo": "assets/logo.svg",
+  "mcpServers": {
+    "costnative": { "url": "https://mcp.costnative.com" }
+  }
+}
