@@ -1,0 +1,13 @@
+{
+  "input": {
+    "workspace_id": "wsp_XG-lR2vXB7Ma_bvUomUv2w",
+    "stages": [
+      "inProgress"
+    ],
+    "sort": "largestSaving"
+  },
+  "output": "{\"data\":[{\"title\":\"Delete 14 unattached gp2 volumes in eu-central-1\",\"id\":\"sav_SKFMDC4WRN3bDc0ih-XbRA\",\"estimatedMonthlySaving\":\"327.68000000\",\"currency\":\"USD\",\"status\":\"implemented\",\"source\":\"manual\",\"confidence\":\"high\",\"risk\":\"low\",\"effort\":\"low\",\"ownerName\":\"Platform team\",\"evidence\":\"Unattached for more than 60 days; 3.2 TiB in total.\"},{\"title\":\"Lower CPU and memory requests of Deployment/search-indexer in prod-eu-1\",\"id\":\"sav__l3sH9_plJrc1V8-2jn6hw\",\"estimatedMonthlySaving\":\"186.40000000\",\"currency\":\"USD\",\"status\":\"accepted\",\"type\":\"rightsizing\",\"source\":\"kubernetesAnalysis\",\"confidence\":\"medium\",\"risk\":\"low\",\"effort\":\"low\",\"ownerName\":\"Search team\",\"evidence\":\"Used 19% of requested CPU and 40% of requested memory over the last 30 days; peak 34% CPU, 54% memory.\",\"resourceId\":\"prod-eu-1/search/Deployment/search-indexer\"}]}",
+  "verdict": "ok",
+  "recordedAt": "2026-12-29T16:25:42.772Z",
+  "model": "claude-sonnet-5-6"
+}

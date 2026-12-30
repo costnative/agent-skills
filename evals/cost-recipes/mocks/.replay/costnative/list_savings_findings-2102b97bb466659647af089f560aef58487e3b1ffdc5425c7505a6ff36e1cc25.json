@@ -1,0 +1,15 @@
+{
+  "input": {
+    "workspace_id": "wsp_XG-lR2vXB7Ma_bvUomUv2w",
+    "stages": [
+      "toReview",
+      "inProgress"
+    ],
+    "sort": "largestSaving",
+    "limit": 100
+  },
+  "output": "{\"data\": [{\"title\": \"Buy a 1-year Azure reservation for D8s v5 in uaenorth\", \"id\": \"sav_w8jwMvA4DNzbkiLAC4Ynsw\", \"estimatedMonthlySaving\": \"1650.00000000\", \"currency\": \"AED\", \"status\": \"open\", \"type\": \"commitmentPurchase\", \"source\": \"azureAdvisor\", \"confidence\": \"medium\", \"risk\": \"medium\", \"effort\": \"low\", \"ownerName\": \"Infrastructure\", \"evidence\": \"Steady D8s v5 usage of 6 instances on every day of the last 30.\"}, {\"title\": \"Rightsize i-0a4be19c2d7f30e85 from m5.4xlarge to m7g.2xlarge\", \"id\": \"sav_KIiNvJ8yO6ZLAP-i_puJgg\", \"estimatedMonthlySaving\": \"412.80000000\", \"currency\": \"USD\", \"status\": \"open\", \"type\": \"rightsizing\", \"source\": \"awsCostOptimizationHub\", \"confidence\": \"high\", \"risk\": \"low\", \"effort\": \"medium\", \"evidence\": \"Maximum CPU 21% and memory 34% over the last 14 days.\", \"resourceId\": \"arn:aws:ec2:us-east-1:210987654321:instance/i-0a4be19c2d7f30e85\"}, {\"title\": \"Delete 14 unattached gp2 volumes in eu-central-1\", \"id\": \"sav_SKFMDC4WRN3bDc0ih-XbRA\", \"estimatedMonthlySaving\": \"327.68000000\", \"currency\": \"USD\", \"status\": \"implemented\", \"source\": \"manual\", \"confidence\": \"high\", \"risk\": \"low\", \"effort\": \"low\", \"ownerName\": \"Platform team\", \"evidence\": \"Unattached for more than 60 days; 3.2 TiB in total.\"}, {\"title\": \"Lower CPU and memory requests of Deployment/search-indexer in prod-eu-1\", \"id\": \"sav__l3sH9_plJrc1V8-2jn6hw\", \"estimatedMonthlySaving\": \"186.40000000\", \"currency\": \"USD\", \"status\": \"accepted\", \"type\": \"rightsizing\", \"source\": \"kubernetesAnalysis\", \"confidence\": \"medium\", \"risk\": \"low\", \"effort\": \"low\", \"ownerName\": \"Search team\", \"evidence\": \"Used 19% of requested CPU and 40% of requested memory over the last 30 days; peak 34% CPU, 54% memory.\", \"resourceId\": \"prod-eu-1/search/Deployment/search-indexer\"}]}",
+  "verdict": "ok",
+  "recordedAt": "2026-12-29T15:55:32.423Z",
+  "model": "claude-sonnet-5-6"
+}

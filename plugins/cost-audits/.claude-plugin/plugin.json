@@ -1,0 +1,10 @@
+{
+  "name": "cost-audits",
+  "version": "0.1.0",
+  "description": "Audit your own cloud and AI bills with no Costnative account: why the bill changed, tag coverage, commitment use, AI spend by model and AI coding seats, read-only from your billing exports and admin APIs.",
+  "author": { "name": "Costnative", "url": "https://costnative.com" },
+  "homepage": "https://docs.costnative.com/developers/agent-skills",
+  "repository": "https://github.com/costnative/agent-skills",
+  "license": "Apache-2.0",
+  "keywords": ["finops", "cloud-costs", "focus", "billing-export", "ai-costs"]
+}
